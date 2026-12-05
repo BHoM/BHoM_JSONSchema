@@ -1,0 +1,24 @@
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "$id" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Classification_oM/Attributes/CategoryLevelAttribute.json",
+  "title" : "CategoryLevelAttribute",
+  "type" : ["object", "null"],
+  "description" : "CategoryLevelAttribute: Stores the level of a classification category on the enum member it is applied to. What a level means is defined by the enum that uses the attribute and is stated in that enum's description (RICSCategory, for example, uses it for the reporting stage). Read back by reflection.",
+  "properties" : {
+    "Level" : {
+      "type" : "integer",
+      "description" : "The level of the category. Its meaning is defined by the enum the attribute is applied to; see that enum's description."
+    },
+    "TypeId" : { },
+    "_t" : {
+      "type" : "string",
+      "description" : "Optional type disciminator.",
+      "const" : "BH.oM.Classification.Attributes.CategoryLevelAttribute"
+    },
+    "_bhomVersion" : {
+      "type" : ["string", "null"],
+      "description" : "Optional version of BHoM used as part of automatic versioning and schema upgrades."
+    }
+  },
+  "required" : ["Level"]
+}

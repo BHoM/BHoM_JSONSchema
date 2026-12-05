@@ -1,0 +1,34 @@
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "$id" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/RFEM6_oM/Fragments/RFEMMemberData.json",
+  "title" : "RFEMMemberData",
+  "type" : ["object", "null"],
+  "description" : "RFEMMemberData: RFEM member data that a BHoM bar cannot store on its own. Used for rigid members, which have no BHoM bar type and often no cross-section, for members oriented by a help node, and for nodes RFEM places along a member.",
+  "properties" : {
+    "MemberType" : {
+      "type" : ["string", "null"],
+      "description" : "RFEM member type name when it has no BHoM equivalent, for example Rigid. Empty for ordinary beams, trusses and tie members."
+    },
+    "RotationHelpNode" : {
+      "description" : "Node RFEM uses to orient the member when the rotation is defined by a help node rather than an angle. Node: 0D finite element for structural analysis. Node class contains positional information as well as orientation and support.",
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/Elements/Node.json"
+    },
+    "NodesOnMember" : {
+      "type" : ["array", "null"],
+      "description" : "Nodes RFEM places along the member, between its ends. These are not extra bar ends, and each node keeps its own support.",
+      "items" : {
+        "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/Elements/Node.json"
+      }
+    },
+    "_t" : {
+      "type" : "string",
+      "description" : "Optional type disciminator.",
+      "const" : "BH.oM.Adapters.RFEM6.Fragments.RFEMMemberData"
+    },
+    "_bhomVersion" : {
+      "type" : ["string", "null"],
+      "description" : "Optional version of BHoM used as part of automatic versioning and schema upgrades."
+    }
+  },
+  "required" : ["MemberType", "RotationHelpNode", "NodesOnMember"]
+}
