@@ -1,0 +1,23 @@
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "$id" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/RFEM6_oM/Fragments/RFEMLoadPolygon.json",
+  "title" : "RFEMLoadPolygon",
+  "type" : ["object", "null"],
+  "description" : "RFEMLoadPolygon: Restricts an area load to a polygonal region, pushed to and pulled from RFEM as a free polygon load.",
+  "properties" : {
+    "Polygon" : {
+      "description" : "Closed polygon bounding the loaded region, in global coordinates. Polygon: Simple Polygon. Closed, planar and non-self intersecting. Can be irregular, convex and/or concave.",
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Geometry_oM/Polygon.json"
+    },
+    "_t" : {
+      "type" : "string",
+      "description" : "Optional type disciminator.",
+      "const" : "BH.oM.Adapters.RFEM6.Fragments.RFEMLoadPolygon"
+    },
+    "_bhomVersion" : {
+      "type" : ["string", "null"],
+      "description" : "Optional version of BHoM used as part of automatic versioning and schema upgrades."
+    }
+  },
+  "required" : ["Polygon"]
+}

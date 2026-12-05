@@ -1,0 +1,26 @@
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "$id" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/RFEM6_oM/Fragments/RFEMEdgeLines.json",
+  "title" : "RFEMEdgeLines",
+  "type" : ["object", "null"],
+  "description" : "RFEMEdgeLines: Holds every RFEM line created for a single BHoM edge, for example one line per segment of a polyline edge.",
+  "properties" : {
+    "Lines" : {
+      "type" : ["array", "null"],
+      "description" : "RFEM lines making up the edge, in edge order.",
+      "items" : {
+        "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/RFEM6_oM/IntermediateDatastructure/Geometry/RFEMLine.json"
+      }
+    },
+    "_t" : {
+      "type" : "string",
+      "description" : "Optional type disciminator.",
+      "const" : "BH.oM.Adapters.RFEM6.Fragments.RFEMEdgeLines"
+    },
+    "_bhomVersion" : {
+      "type" : ["string", "null"],
+      "description" : "Optional version of BHoM used as part of automatic versioning and schema upgrades."
+    }
+  },
+  "required" : ["Lines"]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "$id" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Classification_oM/Attributes/CategoryCodeAttribute.json",
+  "title" : "CategoryCodeAttribute",
+  "type" : ["object", "null"],
+  "description" : "CategoryCodeAttribute: Stores the hierarchical code of a classification category on the enum member it is applied to, for example 2.1.2. Read back by reflection.",
+  "properties" : {
+    "Code" : {
+      "type" : ["string", "null"],
+      "description" : "The category code, with the levels separated by dots (for example 2.1.2)."
+    },
+    "TypeId" : { },
+    "_t" : {
+      "type" : "string",
+      "description" : "Optional type disciminator.",
+      "const" : "BH.oM.Classification.Attributes.CategoryCodeAttribute"
+    },
+    "_bhomVersion" : {
+      "type" : ["string", "null"],
+      "description" : "Optional version of BHoM used as part of automatic versioning and schema upgrades."
+    }
+  },
+  "required" : ["Code"]
+}
