@@ -4,7 +4,7 @@
   "required" : ["_t"],
   "properties" : {
     "_t" : {
-      "enum" : ["BH.oM.Structure.FloorSystem.FloorConfigurations.HybridConcreteOnTimber", "BH.oM.Structure.FloorSystem.FloorConfigurations.HybridTimberOnConcreteAndTimber", "BH.oM.Structure.FloorSystem.TimberInfillBeams", "BH.oM.Structure.FloorSystem.TimberJoistFloor"]
+      "enum" : ["BH.oM.Structure.FloorSystem.HybridConcreteOnTimber", "BH.oM.Structure.FloorSystem.HybridTimberOnConcreteAndTimber", "BH.oM.Structure.FloorSystem.TimberInfillBeams", "BH.oM.Structure.FloorSystem.TimberJoistFloor"]
     }
   },
   "allOf" : [{
@@ -12,26 +12,26 @@
         "properties" : {
           "_t" : {
             "type" : "string",
-            "const" : "BH.oM.Structure.FloorSystem.FloorConfigurations.HybridConcreteOnTimber"
+            "const" : "BH.oM.Structure.FloorSystem.HybridConcreteOnTimber"
           }
         },
         "required" : ["_t"]
       },
       "then" : {
-        "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/FloorSystem/FloorConfigurations/HybridConcreteOnTimber.json"
+        "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/FloorSystem/HybridConcreteOnTimber.json"
       }
     }, {
       "if" : {
         "properties" : {
           "_t" : {
             "type" : "string",
-            "const" : "BH.oM.Structure.FloorSystem.FloorConfigurations.HybridTimberOnConcreteAndTimber"
+            "const" : "BH.oM.Structure.FloorSystem.HybridTimberOnConcreteAndTimber"
           }
         },
         "required" : ["_t"]
       },
       "then" : {
-        "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/FloorSystem/FloorConfigurations/HybridTimberOnConcreteAndTimber.json"
+        "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/FloorSystem/HybridTimberOnConcreteAndTimber.json"
       }
     }, {
       "if" : {

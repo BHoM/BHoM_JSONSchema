@@ -1,6 +1,6 @@
 {
   "$schema" : "https://json-schema.org/draft/2020-12/schema",
-  "$id" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/FloorSystem/FloorConfigurations/HybridTimberOnSteel.json",
+  "$id" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/FloorSystem/HybridTimberOnSteel.json",
   "title" : "HybridTimberOnSteel",
   "type" : ["object", "null"],
   "description" : "HybridTimberOnSteel: Hybrid floor configuration of a timber slab on top of a steel frame of primary and secondary beams.",
@@ -64,7 +64,7 @@
     "_t" : {
       "type" : "string",
       "description" : "Optional type disciminator.",
-      "const" : "BH.oM.Structure.FloorSystem.FloorConfigurations.HybridTimberOnSteel"
+      "const" : "BH.oM.Structure.FloorSystem.HybridTimberOnSteel"
     },
     "_bhomVersion" : {
       "type" : ["string", "null"],
