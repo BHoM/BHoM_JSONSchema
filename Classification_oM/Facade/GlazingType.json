@@ -1,6 +1,6 @@
 {
   "$schema" : "https://json-schema.org/draft/2020-12/schema",
-  "$id" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Classification_oM/Facade/GlazingType.json",
+  "$id" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Classification_oM/Facade/GlazingType.json",
   "anyOf" : [{
       "type" : "string",
       "enum" : ["Undefined", "SingleGlazing", "DoubleGlazingUnit", "TripleGlazingUnit", "Other"]

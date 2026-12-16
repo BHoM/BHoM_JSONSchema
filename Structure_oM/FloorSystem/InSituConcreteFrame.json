@@ -1,29 +1,29 @@
 {
   "$schema" : "https://json-schema.org/draft/2020-12/schema",
-  "$id" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/FloorSystem/InSituConcreteFrame.json",
+  "$id" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Structure_oM/FloorSystem/InSituConcreteFrame.json",
   "title" : "InSituConcreteFrame",
   "type" : ["object", "null"],
   "description" : "InSituConcreteFrame: Floor configuration of an in-situ concrete slab supported on a concrete frame of primary and secondary beams.",
   "properties" : {
     "Slab" : {
       "description" : "Surface property defining the construction and thickness of the slab. ConstantThickness: Simplest property for 2D analytical elements with a constant thickness and homogenous material across the whole element.",
-      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/SurfaceProperties/ConstantThickness.json"
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Structure_oM/SurfaceProperties/ConstantThickness.json"
     },
     "SlabReinforcement" : {
       "description" : "Reinforcement of the slab, defined either as an estimated density or as an explicit layout. Can be null if no slab reinforcement is to be accounted for. ISlabReinforcement: Base interface for the reinforcement definition of the slab in a floor configuration, for example estimated as a density (EstimateSlabReinforcement) or explicitly laid out (LayoutSlabReinforcement).",
-      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/FloorSystem/ISlabReinforcement.json"
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Structure_oM/FloorSystem/ISlabReinforcement.json"
     },
     "PrimaryBeam" : {
       "description" : "Section of the primary beams spanning between columns in the local X direction. ConcreteSection: Concrete section to be used on Bars. Defined by a section profile. Note that all section constants are assuming an uncracked section and are disregarding reinforcement.",
-      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/SectionProperties/ConcreteSection.json"
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Structure_oM/SectionProperties/ConcreteSection.json"
     },
     "SecondaryBeam" : {
       "description" : "Section of the secondary beams spanning between the primary beams in the local Y direction. ConcreteSection: Concrete section to be used on Bars. Defined by a section profile. Note that all section constants are assuming an uncracked section and are disregarding reinforcement.",
-      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/SectionProperties/ConcreteSection.json"
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Structure_oM/SectionProperties/ConcreteSection.json"
     },
     "BeamReinforcement" : {
       "description" : "Reinforcement applied to the beams. Can be left null if more detailed reinforcement is applied to the ConcreteSections for Primary and Secondary beams. IBeamReinforcement: Base interface for the reinforcement definition of the beams in a floor configuration, for example EstimateBeamReinforcement.",
-      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/FloorSystem/IBeamReinforcement.json"
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Structure_oM/FloorSystem/IBeamReinforcement.json"
     },
     "NumSecondary" : {
       "type" : "integer",
@@ -45,7 +45,7 @@
       "type" : ["string", "null"]
     },
     "Fragments" : {
-      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/BHoM/FragmentSet.json"
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/BHoM/FragmentSet.json"
     },
     "Tags" : {
       "type" : ["array", "null"],

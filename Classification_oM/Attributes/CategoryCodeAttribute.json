@@ -1,6 +1,6 @@
 {
   "$schema" : "https://json-schema.org/draft/2020-12/schema",
-  "$id" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Classification_oM/Attributes/CategoryCodeAttribute.json",
+  "$id" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Classification_oM/Attributes/CategoryCodeAttribute.json",
   "title" : "CategoryCodeAttribute",
   "type" : ["object", "null"],
   "description" : "CategoryCodeAttribute: Stores the hierarchical code of a classification category on the enum member it is applied to, for example 2.1.2. Read back by reflection.",

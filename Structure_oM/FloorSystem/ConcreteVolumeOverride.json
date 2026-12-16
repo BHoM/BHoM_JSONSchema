@@ -1,6 +1,6 @@
 {
   "$schema" : "https://json-schema.org/draft/2020-12/schema",
-  "$id" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/FloorSystem/ConcreteVolumeOverride.json",
+  "$id" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Structure_oM/FloorSystem/ConcreteVolumeOverride.json",
   "title" : "ConcreteVolumeOverride",
   "type" : ["object", "null"],
   "description" : "ConcreteVolumeOverride: Overrides the concrete volume per unit area of a slab on deck, instead of calculating it from the slab properties. The volume of the deck is still calculated from the slab on deck properties.",

@@ -1,25 +1,25 @@
 {
   "$schema" : "https://json-schema.org/draft/2020-12/schema",
-  "$id" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/FloorSystem/TimberJoistFloor.json",
+  "$id" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Structure_oM/FloorSystem/TimberJoistFloor.json",
   "title" : "TimberJoistFloor",
   "type" : ["object", "null"],
   "description" : "TimberJoistFloor: Floor configuration of timber primary and secondary beams with tertiary beams (joists) spanning between the secondary beams, supporting a timber slab of constant thickness.",
   "properties" : {
     "Slab" : {
       "description" : "Surface property defining the construction and thickness of the slab. ConstantThickness: Simplest property for 2D analytical elements with a constant thickness and homogenous material across the whole element.",
-      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/SurfaceProperties/ConstantThickness.json"
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Structure_oM/SurfaceProperties/ConstantThickness.json"
     },
     "PrimaryBeam" : {
       "description" : "Section of the primary beams (girders) spanning between columns in the local X direction. TimberSection: Timber section to be used on Bars. Defined by a section profile.",
-      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/SectionProperties/TimberSection.json"
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Structure_oM/SectionProperties/TimberSection.json"
     },
     "SecondaryBeam" : {
       "description" : "Section of the secondary (infill) beams spanning between the primary beams in the local Y direction. TimberSection: Timber section to be used on Bars. Defined by a section profile.",
-      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/SectionProperties/TimberSection.json"
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Structure_oM/SectionProperties/TimberSection.json"
     },
     "TertiaryBeam" : {
       "description" : "Section of the tertiary beams spanning between the secondary beams in the local X direction. TimberSection: Timber section to be used on Bars. Defined by a section profile.",
-      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/SectionProperties/TimberSection.json"
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Structure_oM/SectionProperties/TimberSection.json"
     },
     "PrimaryBeamTopLevel" : {
       "type" : "number",
@@ -49,7 +49,7 @@
       "type" : ["string", "null"]
     },
     "Fragments" : {
-      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/BHoM/FragmentSet.json"
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/BHoM/FragmentSet.json"
     },
     "Tags" : {
       "type" : ["array", "null"],

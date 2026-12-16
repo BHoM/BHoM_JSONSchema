@@ -1,6 +1,6 @@
 {
   "$schema" : "https://json-schema.org/draft/2020-12/schema",
-  "$id" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/FloorSystem/FloorDesign.json",
+  "$id" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Structure_oM/FloorSystem/FloorDesign.json",
   "title" : "FloorDesign",
   "type" : ["object", "null"],
   "description" : "FloorDesign: Design of a floor bay, combining a floor configuration and its column configurations with the spans, loading and performance data (depth, mass, fire rating, edge condition and design code) the design was developed for.",
@@ -11,11 +11,11 @@
     },
     "FloorConfiguration" : {
       "description" : "Configuration of the floor structure, i.e. the slab and framing, that the design is based on. IFloorConfiguration: Base interface for a floor structure configuration, describing the structural makeup of a floor bay such as RCFlatSlab or TimberInfillBeams. Specific configurations combine this with the interfaces describing the slab and framing they contain.",
-      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/FloorSystem/IFloorConfiguration.json"
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Structure_oM/FloorSystem/IFloorConfiguration.json"
     },
     "ColumnConfiguration" : {
       "description" : "Column data for the columns supporting the floor, giving the column required for different numbers of supported stories. ColumnData: Collection of column configurations that together define the columns required to support a floor design. Each configuration gives the column required for a particular number of supported stories.",
-      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/FloorSystem/ColumnData.json"
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Structure_oM/FloorSystem/ColumnData.json"
     },
     "SpanX" : {
       "type" : "number",
@@ -47,7 +47,7 @@
     },
     "EdgeCondition" : {
       "description" : "Position of the floor bay within the floor plate that the design applies to. Defaults to Interior. EdgeCondition: Position of a floor bay within the floor plate, which affects the design of the bay.",
-      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/FloorSystem/EdgeCondition.json"
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Structure_oM/FloorSystem/EdgeCondition.json"
     },
     "DesignCode" : {
       "type" : ["string", "null"],
@@ -62,7 +62,7 @@
       "format" : "uuid"
     },
     "Fragments" : {
-      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/BHoM/FragmentSet.json"
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/BHoM/FragmentSet.json"
     },
     "Tags" : {
       "type" : ["array", "null"],

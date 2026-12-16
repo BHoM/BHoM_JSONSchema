@@ -1,17 +1,17 @@
 {
   "$schema" : "https://json-schema.org/draft/2020-12/schema",
-  "$id" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/FloorSystem/EstimateSlabReinforcement.json",
+  "$id" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Structure_oM/FloorSystem/EstimateSlabReinforcement.json",
   "title" : "EstimateSlabReinforcement",
   "type" : ["object", "null"],
   "description" : "EstimateSlabReinforcement: Slab reinforcement for a floor configuration where the reinforcement has been defined as an estimated density.",
   "properties" : {
     "SlabReinforcement" : {
       "description" : "Amount of reinforcement in the main slab. ReinforcementDensity: The reinforcement density of an element and its material.",
-      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/Fragments/ReinforcementDensity.json"
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Structure_oM/Fragments/ReinforcementDensity.json"
     },
     "PrestressTendonDensity" : {
       "description" : "Amount of Prestress tendon in the slab. Will be null if the slab does not contain any prestress tendons. ReinforcementDensity: The reinforcement density of an element and its material.",
-      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/Fragments/ReinforcementDensity.json"
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Structure_oM/Fragments/ReinforcementDensity.json"
     },
     "BHoM_Guid" : {
       "type" : "string",
@@ -21,7 +21,7 @@
       "type" : ["string", "null"]
     },
     "Fragments" : {
-      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/BHoM/FragmentSet.json"
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/BHoM/FragmentSet.json"
     },
     "Tags" : {
       "type" : ["array", "null"],

@@ -1,25 +1,25 @@
 {
   "$schema" : "https://json-schema.org/draft/2020-12/schema",
-  "$id" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/FloorSystem/CompositeSteelInfillBeams.json",
+  "$id" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Structure_oM/FloorSystem/CompositeSteelInfillBeams.json",
   "title" : "CompositeSteelInfillBeams",
   "type" : ["object", "null"],
   "description" : "CompositeSteelInfillBeams: Floor configuration of steel primary beams (girders) and steel secondary (infill) beams acting compositely with a concrete slab through shear studs.",
   "properties" : {
     "Slab" : {
       "description" : "Surface property defining the construction and thickness of the slab. ISurfaceProperty: Base interface for properties for 2D finite element structural objects such as Panels and FEMeshes.",
-      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/SurfaceProperties/ISurfaceProperty.json"
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Structure_oM/SurfaceProperties/ISurfaceProperty.json"
     },
     "SlabReinforcement" : {
       "description" : "Reinforcement of the slab, defined either as an estimated density or as an explicit layout. Can be null if no slab reinforcement is to be accounted for. ISlabReinforcement: Base interface for the reinforcement definition of the slab in a floor configuration, for example estimated as a density (EstimateSlabReinforcement) or explicitly laid out (LayoutSlabReinforcement).",
-      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/FloorSystem/ISlabReinforcement.json"
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Structure_oM/FloorSystem/ISlabReinforcement.json"
     },
     "PrimaryBeam" : {
       "description" : "Section of the primary beams (girders) spanning between columns in the local X direction. ISteelSection: Base interface for Steel section types.",
-      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/SectionProperties/ISteelSection.json"
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Structure_oM/SectionProperties/ISteelSection.json"
     },
     "SecondaryBeam" : {
       "description" : "Section of the secondary (infill) beams spanning between the primary beams in the local Y direction. ISteelSection: Base interface for Steel section types.",
-      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/SectionProperties/ISteelSection.json"
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Structure_oM/SectionProperties/ISteelSection.json"
     },
     "PrimaryBeamTopLevel" : {
       "type" : "number",
@@ -43,7 +43,7 @@
     },
     "IntumescentPaintMaterial" : {
       "description" : "Material of the intumescent paint. Used when computing material takeoffs of the configuration. Material: Physical material to be used for Takeoffs and asigned to Physical elements. Material is capable of storing discipline specific data in Properties.",
-      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Physical_oM/Materials/Material.json"
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Physical_oM/Materials/Material.json"
     },
     "StudDiameter" : {
       "type" : "number",
@@ -71,7 +71,7 @@
     },
     "StudMaterial" : {
       "description" : "Material of the shear studs. Steel: Structural steel material to be used on structural elements and properties or as a fragment of the physical material.",
-      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/MaterialFragments/Steel.json"
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Structure_oM/MaterialFragments/Steel.json"
     },
     "BHoM_Guid" : {
       "type" : "string",
@@ -81,7 +81,7 @@
       "type" : ["string", "null"]
     },
     "Fragments" : {
-      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/BHoM/FragmentSet.json"
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/BHoM/FragmentSet.json"
     },
     "Tags" : {
       "type" : ["array", "null"],

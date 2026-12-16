@@ -1,6 +1,6 @@
 {
   "$schema" : "https://json-schema.org/draft/2020-12/schema",
-  "$id" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Classification_oM/Attributes/CategoryLevelAttribute.json",
+  "$id" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Classification_oM/Attributes/CategoryLevelAttribute.json",
   "title" : "CategoryLevelAttribute",
   "type" : ["object", "null"],
   "description" : "CategoryLevelAttribute: Stores the level of a classification category on the enum member it is applied to. What a level means is defined by the enum that uses the attribute and is stated in that enum's description (RICSCategory, for example, uses it for the reporting stage). Read back by reflection.",

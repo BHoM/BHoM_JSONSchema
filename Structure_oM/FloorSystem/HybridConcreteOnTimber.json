@@ -1,25 +1,25 @@
 {
   "$schema" : "https://json-schema.org/draft/2020-12/schema",
-  "$id" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/FloorSystem/HybridConcreteOnTimber.json",
+  "$id" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Structure_oM/FloorSystem/HybridConcreteOnTimber.json",
   "title" : "HybridConcreteOnTimber",
   "type" : ["object", "null"],
   "description" : "HybridConcreteOnTimber: Hybrid floor configuration of a concrete slab supported on a timber frame of primary and secondary beams.",
   "properties" : {
     "Slab" : {
       "description" : "Surface property defining the construction and thickness of the slab. ISurfaceProperty: Base interface for properties for 2D finite element structural objects such as Panels and FEMeshes.",
-      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/SurfaceProperties/ISurfaceProperty.json"
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Structure_oM/SurfaceProperties/ISurfaceProperty.json"
     },
     "SlabReinforcement" : {
       "description" : "Reinforcement of the slab, defined either as an estimated density or as an explicit layout. Can be null if no slab reinforcement is to be accounted for. ISlabReinforcement: Base interface for the reinforcement definition of the slab in a floor configuration, for example estimated as a density (EstimateSlabReinforcement) or explicitly laid out (LayoutSlabReinforcement).",
-      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/FloorSystem/ISlabReinforcement.json"
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Structure_oM/FloorSystem/ISlabReinforcement.json"
     },
     "PrimaryBeam" : {
       "description" : "Section of the primary beams (girders) spanning between columns in the local X direction. TimberSection: Timber section to be used on Bars. Defined by a section profile.",
-      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/SectionProperties/TimberSection.json"
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Structure_oM/SectionProperties/TimberSection.json"
     },
     "SecondaryBeam" : {
       "description" : "Section of the secondary (infill) beams spanning between the primary beams in the local Y direction. TimberSection: Timber section to be used on Bars. Defined by a section profile.",
-      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/SectionProperties/TimberSection.json"
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Structure_oM/SectionProperties/TimberSection.json"
     },
     "PrimaryBeamTopLevel" : {
       "type" : "number",
@@ -41,7 +41,7 @@
       "type" : ["string", "null"]
     },
     "Fragments" : {
-      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/BHoM/FragmentSet.json"
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/BHoM/FragmentSet.json"
     },
     "Tags" : {
       "type" : ["array", "null"],

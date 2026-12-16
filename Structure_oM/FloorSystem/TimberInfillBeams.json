@@ -1,21 +1,21 @@
 {
   "$schema" : "https://json-schema.org/draft/2020-12/schema",
-  "$id" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/FloorSystem/TimberInfillBeams.json",
+  "$id" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Structure_oM/FloorSystem/TimberInfillBeams.json",
   "title" : "TimberInfillBeams",
   "type" : ["object", "null"],
   "description" : "TimberInfillBeams: Floor configuration of timber primary beams (girders) and timber secondary (infill) beams supporting a timber slab.",
   "properties" : {
     "Slab" : {
       "description" : "Surface property defining the construction and thickness of the slab. ISurfaceProperty: Base interface for properties for 2D finite element structural objects such as Panels and FEMeshes.",
-      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/SurfaceProperties/ISurfaceProperty.json"
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Structure_oM/SurfaceProperties/ISurfaceProperty.json"
     },
     "PrimaryBeam" : {
       "description" : "Section of the primary beams (girders) spanning between columns in the local X direction. TimberSection: Timber section to be used on Bars. Defined by a section profile.",
-      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/SectionProperties/TimberSection.json"
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Structure_oM/SectionProperties/TimberSection.json"
     },
     "SecondaryBeam" : {
       "description" : "Section of the secondary (infill) beams spanning between the primary beams in the local Y direction. TimberSection: Timber section to be used on Bars. Defined by a section profile.",
-      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/SectionProperties/TimberSection.json"
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Structure_oM/SectionProperties/TimberSection.json"
     },
     "PrimaryBeamTopLevel" : {
       "type" : "number",
@@ -37,7 +37,7 @@
       "type" : ["string", "null"]
     },
     "Fragments" : {
-      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/BHoM/FragmentSet.json"
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/BHoM/FragmentSet.json"
     },
     "Tags" : {
       "type" : ["array", "null"],

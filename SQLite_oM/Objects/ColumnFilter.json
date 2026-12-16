@@ -1,13 +1,18 @@
 {
   "$schema" : "https://json-schema.org/draft/2020-12/schema",
-  "$id" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/OpenStreetMap_oM/QueryString.json",
-  "title" : "QueryString",
+  "$id" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/SQLite_oM/Objects/ColumnFilter.json",
+  "title" : "ColumnFilter",
   "type" : ["object", "null"],
-  "description" : "QueryString: The OpenStreetMap Overpass API query statement in Overpass QL format.",
+  "description" : "ColumnFilter: Represents a filter condition for a specific database column with support for multiple values (IN clause).",
   "properties" : {
-    "Query" : {
+    "ColumnName" : {
       "type" : ["string", "null"],
-      "description" : "Query statement as a string."
+      "description" : "Name of the database column to filter on."
+    },
+    "Values" : {
+      "type" : ["array", "null"],
+      "description" : "List of values to match against for this column. Multiple values create an IN clause condition.",
+      "items" : { }
     },
     "BHoM_Guid" : {
       "type" : "string",
@@ -17,7 +22,7 @@
       "type" : ["string", "null"]
     },
     "Fragments" : {
-      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/BHoM/FragmentSet.json"
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/BHoM/FragmentSet.json"
     },
     "Tags" : {
       "type" : ["array", "null"],
@@ -32,12 +37,12 @@
     "_t" : {
       "type" : "string",
       "description" : "Optional type disciminator.",
-      "const" : "BH.oM.Adapters.OpenStreetMap.QueryString"
+      "const" : "BH.oM.SQLite.Objects.ColumnFilter"
     },
     "_bhomVersion" : {
       "type" : ["string", "null"],
       "description" : "Optional version of BHoM used as part of automatic versioning and schema upgrades."
     }
   },
-  "required" : ["Query"]
+  "required" : ["ColumnName", "Values"]
 }

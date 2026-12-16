@@ -1,6 +1,6 @@
 {
   "$schema" : "https://json-schema.org/draft/2020-12/schema",
-  "$id" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Classification_oM/Environment/EnergyScope.json",
+  "$id" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Classification_oM/Environment/EnergyScope.json",
   "anyOf" : [{
       "type" : "string",
       "enum" : ["Undefined", "CommonArea", "PublicRealm", "TenantedArea", "WholeBuilding", "Other"]

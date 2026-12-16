@@ -1,0 +1,55 @@
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "$id" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/OpenAI_oM/PromptExecutionConfig.json",
+  "title" : "PromptExecutionConfig",
+  "type" : ["object", "null"],
+  "description" : "PromptExecutionConfig: Configuration for executing prompt commands in OpenAI's API, e.g. GenerateResponse or GenerateChatCompletion.",
+  "properties" : {
+    "Temperature" : {
+      "type" : "number",
+      "description" : "Temperature setting for the prompt execution, controlling randomness in the output. A higher value (e.g., 1.0) results in more creative responses, while a lower value (e.g., 0.1) makes the output more focused and deterministic.\nOnly supported by some models (currently GPT-6 Astra), otherwise ignored with a warning. Leave as NaN to use the model's default."
+    },
+    "TopP" : {
+      "type" : "number",
+      "description" : "Top-p setting for the prompt execution, controlling diversity in the output. It limits the model to consider only the most probable tokens whose cumulative probability exceeds this value. A value of 1.0 means no restriction, while lower values (e.g., 0.9) restrict the output to a smaller set of tokens.\nOnly supported by some models (currently GPT-6 Astra), otherwise ignored with a warning. Leave as NaN to use the model's default."
+    },
+    "MaxTokens" : {
+      "type" : "integer",
+      "description" : "Maximum number of tokens the model can generate, including reasoning tokens that are not part of the visible output. If the limit is reached, the response is incomplete and the prompt execution fails, so leave enough headroom for reasoning."
+    },
+    "ReasoningEffort" : {
+      "description" : "How much the model reasons before answering. Lower effort is faster and cheaper; Default leaves the choice to the model. Values not supported by the model are ignored with a warning. ReasoningEffort: How much a reasoning model thinks before it answers. Higher effort generally improves quality on complex tasks at the cost of latency and output tokens. Supported values vary by model.",
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/OpenAI_oM/Enums/ReasoningEffort.json"
+    },
+    "TimeoutSeconds" : {
+      "type" : "integer",
+      "description" : "Timeout in seconds for the prompt execution. This setting determines how long the system will wait for a response before timing out. Reasoning models can take noticeably longer to respond than non-reasoning ones."
+    },
+    "OutputType" : {
+      "description" : "How the model response should be formatted. Defaults to plain text with no format constraint. IOutputType: Describes how the model response should be formatted when executing a prompt.",
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/OpenAI_oM/Output/IOutputType.json"
+    },
+    "WrapNonBHoMObjects" : {
+      "type" : "boolean",
+      "description" : "If true, the Push action wraps any non-BHoM type into a BH.oM.Adapter.ObjectWrapper, allowing them to make use of the full Adapter workflow."
+    },
+    "AllowHashForComparing" : {
+      "type" : "boolean",
+      "description" : "If true and if no specific EqualityComparer is found for the type, Diffing hashes are computed and used to compare the objects."
+    },
+    "DiffingConfig" : {
+      "description" : "Configurations for the Diffing hashing. Requires `AllowHashForComparing` to be set to true. DiffingConfig: General configurations for the Diffing process, including settings for the Hash computation.",
+      "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/v10.0/Diffing_oM/DiffingConfig.json"
+    },
+    "_t" : {
+      "type" : "string",
+      "description" : "Optional type disciminator.",
+      "const" : "BH.oM.Adapters.OpenAI.PromptExecutionConfig"
+    },
+    "_bhomVersion" : {
+      "type" : ["string", "null"],
+      "description" : "Optional version of BHoM used as part of automatic versioning and schema upgrades."
+    }
+  },
+  "required" : ["Temperature", "TopP", "MaxTokens", "ReasoningEffort", "TimeoutSeconds", "OutputType"]
+}
