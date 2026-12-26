@@ -6,7 +6,7 @@
   "description" : "DiurnalPlotCommand: Use in conjunction with the LadybugToolsAdapter to run a diurnal analysis on a specific key of an epw file, and output a plot.",
   "properties" : {
     "EPWFile" : {
-      "description" : "The EPW file to analyse. FileSettings: The fileSettings, file name and directory, to use with an adapter for push and pull",
+      "description" : "The EPW file to analyse. FileSettings: The fileSettings, file name and directory, to use with an adapter for push and pull.",
       "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Adapter_oM/FileSettings.json"
     },
     "EPWKey" : {

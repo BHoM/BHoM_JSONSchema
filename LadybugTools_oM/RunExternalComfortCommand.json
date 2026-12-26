@@ -6,7 +6,7 @@
   "description" : "RunExternalComfortCommand: Command that when executed with the LadybugTools Adapter, runs an External Comfort simulation and returns an ExternalComfort object containing results.",
   "properties" : {
     "EPWFile" : {
-      "description" : "The path to an EPW file. FileSettings: The fileSettings, file name and directory, to use with an adapter for push and pull",
+      "description" : "The path to an EPW file. FileSettings: The fileSettings, file name and directory, to use with an adapter for push and pull.",
       "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Adapter_oM/FileSettings.json"
     },
     "SimulationResult" : {
