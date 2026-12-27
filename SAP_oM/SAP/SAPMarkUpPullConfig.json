@@ -6,11 +6,11 @@
   "description" : "SAPMarkUpPullConfig: Configurations specific for an Adapter Action (Push, Pull, etc).\nConsider that your tookit might have a more specific implementation available. Try to look for [your toolkit name]ActionConfig.",
   "properties" : {
     "SAPMarkupFile" : {
-      "description" : "Set the location of the Bluebeam SAP XML markup file. FileSettings: The fileSettings, file name and directory, to use with an adapter for push and pull",
+      "description" : "Set the location of the Bluebeam SAP XML markup file. FileSettings: The fileSettings, file name and directory, to use with an adapter for push and pull.",
       "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Adapter_oM/FileSettings.json"
     },
     "ExcelFile" : {
-      "description" : "Set the location of the Excel schedules definitions file. FileSettings: The fileSettings, file name and directory, to use with an adapter for push and pull",
+      "description" : "Set the location of the Excel schedules definitions file. FileSettings: The fileSettings, file name and directory, to use with an adapter for push and pull.",
       "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Adapter_oM/FileSettings.json"
     },
     "BluebeamConfig" : {

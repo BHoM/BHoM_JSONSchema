@@ -5,7 +5,7 @@
   "type" : ["object", "null"],
   "properties" : {
     "EPWFile" : {
-      "description" : "The EPW file that acts as the base for comparisons. FileSettings: The fileSettings, file name and directory, to use with an adapter for push and pull",
+      "description" : "The EPW file that acts as the base for comparisons. FileSettings: The fileSettings, file name and directory, to use with an adapter for push and pull.",
       "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Adapter_oM/FileSettings.json"
     },
     "EPWKey" : {
